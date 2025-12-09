@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of BLE Waveform Monitor Pro v5.1",
+  "description": "Real-time BLE waveform visualization tool with fixed zooming and scrolling stability.",
+  "requestFramePermissions": [
+    "bluetooth"
+  ]
+}
